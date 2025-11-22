@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aryan Sharma — Portfolio</title>
+  <meta name="description" content="Portfolio of Aryan Sharma — copywriting, web projects, bots, and creative builds." />
+  <style>
+    :root{
+      --bg:#0b0f14; --card:#0f1720; --muted:#9aa4b2; --accent: linear-gradient(90deg,#7c3aed,#06b6d4);
+      --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.02);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background: radial-gradient(1200px 600px at 10% 10%, rgba(124,58,237,0.06), transparent), radial-gradient(900px 400px at 90% 90%, rgba(6,182,212,0.04), transparent), var(--bg); color:#e6eef6; -webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    header{position:fixed;left:0;right:0;top:16px;display:flex;justify-content:center;z-index:60}
+    .nav{width:1100px;max-width:92%;display:flex;align-items:center;justify-content:space-between;padding:8px 14px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:14px;backdrop-filter: blur(6px);box-shadow: 0 6px 24px rgba(2,6,23,0.6)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#7c3aed,#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;color:#071026}
+    nav a{margin-left:18px;font-size:14px;color:var(--muted);text-decoration:none}
+    main{padding-top:120px;max-width:1100px;margin:0 auto}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:34px;align-items:center;margin-bottom:40px}
+    .hero-card{padding:36px;border-radius:18px;background:linear-gradient(180deg,var(--glass),transparent);box-shadow:0 12px 40px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    h1{font-size:38px;margin:0 0 10px 0;line-height:1.02}
+    .subtitle{color:var(--muted);margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn{padding:10px 16px;border-radius:10px;background:linear-gradient(90deg,#111827,transparent);border:1px solid rgba(255,255,255,0.04);cursor:pointer}
+    .btn-primary{background:var(--accent);color:#021927;font-weight:600;border:none;box-shadow:0 8px 30px rgba(124,58,237,0.12);}
+
+    /* profile card */
+    .profile{padding:18px;border-radius:14px;background:linear-gradient(180deg,var(--card),transparent);display:flex;flex-direction:column;gap:12px}
+    .avatar{width:100%;height:220px;border-radius:12px;background:linear-gradient(135deg,#0f1720,#0b1220);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--muted)}
+    .info{display:flex;flex-direction:column;gap:6px}
+
+    /* sections */
+    section{margin-bottom:28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{padding:18px;border-radius:12px;background:linear-gradient(180deg,var(--glass-2),transparent);border:1px solid rgba(255,255,255,0.02);}
+    .skill{display:flex;flex-direction:column;gap:8px}
+    .skill .bar{height:8px;border-radius:999px;background:rgba(255,255,255,0.04);overflow:hidden}
+    .skill .bar > i{display:block;height:100%;background:linear-gradient(90deg,#7c3aed,#06b6d4);width:80%}
+
+    /* projects */
+    .projects .project{display:flex;gap:12px;align-items:center}
+    .thumb{width:96px;height:64px;border-radius:8px;background:linear-gradient(135deg,#0b1220,#071026);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+
+    footer{padding:34px 0;color:var(--muted);text-align:center}
+
+    /* animations */
+    .reveal{opacity:0;transform:translateY(18px);transition:all 680ms cubic-bezier(.2,.9,.2,1)}
+    .reveal.show{opacity:1;transform:none}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){.grid-3{grid-template-columns:1fr}nav a{display:none}.nav{padding:8px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand"><div class="logo">AS</div><div>
+        <div style="font-weight:700">Aryan Sharma</div>
+        <div style="font-size:12px;color:var(--muted)">Creative developer & copywriter</div>
+      </div></div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-card reveal">
+        <h1>Hi — I'm <span style="background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent;">Aryan Sharma</span></h1>
+        <p class="subtitle">I build clean, creative web experiences and write copy that converts. 18-year-old student balancing design, bots, and online projects.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#projects">See Projects</a>
+          <a class="btn" href="mailto:thegoatlifestyles@gmail.com">Email Me</a>
+        </div>
+        <div style="margin-top:20px;color:var(--muted);font-size:13px">Available for freelance work · Open to collaborations</div>
+      </div>
+
+      <aside class="profile reveal">
+        <div class="avatar">ARYAN SHARMA</div>
+        <div class="info">
+          <div style="font-weight:700">About</div>
+          <div style="color:var(--muted);font-size:14px">I’m an 18-year-old student at Siddhivinayak College. Skilled in copywriting, web development experiments, Telegram bots, and building interactive webpages. I enjoy creative coding and quick prototypes.</div>
+          <div style="display:flex;gap:8px;margin-top:6px">
+            <a class="btn" href="mailto:thegoatlifestyles@gmail.com">thegoatlifestyles@gmail.com</a>
+            <a class="btn" href="https://instagram.com/ryand.dev_" target="_blank">@ryand.dev_</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="skills" class="reveal">
+      <h2 style="margin-bottom:12px">Skills</h2>
+      <div class="grid-3">
+        <div class="card skill">
+          <strong>Web / Frontend</strong>
+          <div style="color:var(--muted);font-size:13px">HTML • CSS • JavaScript • Responsive design</div>
+          <div class="bar" style="margin-top:10px"><i style="width:86%"></i></div>
+        </div>
+        <div class="card skill">
+          <strong>Copywriting & Content</strong>
+          <div style="color:var(--muted);font-size:13px">Blog writing • Landing pages • Engaging microcopy</div>
+          <div class="bar" style="margin-top:10px"><i style="width:92%"></i></div>
+        </div>
+        <div class="card skill">
+          <strong>Tools & Automations</strong>
+          <div style="color:var(--muted);font-size:13px">Telegram Bots • GitHub Pages • MS Office</div>
+          <div class="bar" style="margin-top:10px"><i style="width:80%"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects reveal">
+      <h2 style="margin-bottom:12px">Projects</h2>
+      <div style="display:flex;flex-direction:column;gap:12px">
+
+        <div class="card project">
+          <div class="thumb">BOT</div>
+          <div>
+            <div style="font-weight:700">Telegram Welcome & Link Bot</div>
+            <div style="color:var(--muted);font-size:13px">A keyword-driven bot that shares links, auto-welcomes users and replies to queries. Built with Unigram/VPS-compatible setup.</div>
+            <div style="margin-top:8px;color:var(--muted);font-size:13px">Tech: Python, Unigram, VPS</div>
+          </div>
+        </div>
+
+        <div class="card project">
+          <div class="thumb">WEB</div>
+          <div>
+            <div style="font-weight:700">Romantic Interactive Webpage</div>
+            <div style="color:var(--muted);font-size:13px">A fully-animated multi-page proposal/anniversary page with surprises and interactive effects — built to be shared as a single HTML file.</div>
+            <div style="margin-top:8px;color:var(--muted);font-size:13px">Tech: HTML • CSS • JS</div>
+          </div>
+        </div>
+
+        <div class="card project">
+          <div class="thumb">APP</div>
+          <div>
+            <div style="font-weight:700">Camera Age & Expression Detector (prototype)</div>
+            <div style="color:var(--muted);font-size:13px">A browser-based demo that uses camera input to suggest age and emotions with playful gestures and expressive cues.</div>
+            <div style="margin-top:8px;color:var(--muted);font-size:13px">Tech: JS • MediaDevices • ML model demo</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2 style="margin-bottom:12px">Contact</h2>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px">
+        <div style="color:var(--muted)">Got a project or collab idea? Drop a message.</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="mailto:thegoatlifestyles@gmail.com">Email Me</a>
+          <a class="btn" href="https://instagram.com/ryand.dev_" target="_blank">Instagram</a>
+          <a class="btn" href="https://github.com/" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="reveal">© " + new Date().getFullYear() + " Aryan Sharma — Built with ❤️</footer>
+  </main>
+
+  <script>
+    // simple reveal on scroll
+    const reveals = document.querySelectorAll('.reveal');
+    function showReveals(){
+      const trigger = window.innerHeight*0.85;
+      reveals.forEach(r=>{
+        const rect = r.getBoundingClientRect();
+        if(rect.top < trigger) r.classList.add('show');
+      })
+    }
+    showReveals();
+    window.addEventListener('scroll', showReveals);
+
+    // Small tweak: if user clicks project, open modal (extendable)
+    document.querySelectorAll('.project').forEach(p=>{
+      p.addEventListener('click',()=>{alert('Open project details — you can replace this with modal content.');})
+    });
+  </script>
+</body>
+</html>
